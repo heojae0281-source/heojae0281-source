@@ -17,48 +17,101 @@ $ cat interests.txt
 
 ### 🧑‍💻 About Me
 
-- 🚗 국민대 자율주행 동아리 **FOSCAR 부회장**
-- 📡 **카메라 + 라이다**로 장애물을 인지하고 안전하게 멈추는 기능을 개발했어요
+- 🚗 대회 차량에서 자율주행 **인지 · 판단 · 제어**를 직접 만들어 온 학생이에요
+- 🎓 국민대학교 자동차IT융합학과 · 자율주행 동아리 **FOSCAR 부회장**
 - 📫 Contact: **heojae0281@gmail.com**
-
----
-
-### 🏆 Competitions
-
-- 🏁 **HL FMA 2026** · 1/5 스케일카 자율주행 — 🏆 완주상 (한라대학교 총장상)
-- 🚦 **2026 Autorace** · LIMO Pro 자율주행 — 🏆 최우수상 (한국연구재단 이사장상)
-- 💾 **2026 SK하이닉스 AI Hackathon**
-- 🌊 **2026 SEA:ME Hackathon**
-- 🚗 **제9회 국민대 자율주행 경진대회** · 2026
 
 ---
 
 ### 🚗 Projects
 
 <table>
-<tr><td>
+<tr><td width="52%" valign="top">
 
-#### 🏁 FOSCAR · HL FMA 2026 — 1/5 스케일카 자율주행
-<sub>2026.07 – 2026.09 · 팀 프로젝트 · ROS 2 Humble · C++ / Python</sub>
+#### 🚦 2026 Autorace — LIMO Pro 자율주행
+<sub>2026.11 · 팀 FOSCAR (4명) · ROS 2 Humble · C++ · TensorRT</sub>
 
-**인지·안전 정지 파트를 맡아 개발했어요.**
+🏆 **최우수상** (한국연구재단 이사장상)
 
-- 📡 **라이다 장애물 인지 (`fma_obstacle`)**
-  - 장애물 인지 노드를 처음 만들고, 3D Velodyne → 2D YDLiDAR G2로 포팅
-  - 판단 로직을 ROS와 분리한 순수 모듈로 빼서 시뮬레이션 시나리오로 **TDD**
-- 🛑 **긴급제동 · 동적 장애물 정지**
-  - 차로를 가로지르는 동적 장애물 긴급제동 구현
-  - 카메라·라이다 **교차 확인 정지 판단 노드(`fma_stop_decision`)** 설계·구현
-  - 6초 재판단, 미션 구간 게이팅, 강제 해제 잠금 정책 설계
-- 👁️ **YOLO 비전 인지**
-  - 더미 인형 검출기(`fma_dummy_detector`): ROI 트리거, 다중 클래스, 재학습 모델 교체·검증
-  - YOLO11 앞차 인지 시 6초 정차 패키지(`fma_rearcar_detector`) 신설
-- 🚙 **실차 통합**
-  - 미션 인덱스 도달 시 동적 장애물 스택을 자동 실행하는 bringup 런치
-  - 정속 주행 + 긴급제동 실차 시험 런치와 문서 작성
+- 차선 주행과 미션 8개를 한 바퀴에 이어서 하는 대회에서 **제어 · 미션 · 통합 주행**을 맡았어요
+- 3차선 장애물 회피를 통과점 경로 계획으로 바꿔 시뮬 통과율을 **18.5 % → 80.9 %** 로 올렸어요
+- 라바콘 협로, 차선 추종(RPP), 통합 주행 구조, 실차 튜닝을 맡았어요
+
+📂 [autorace2026](https://github.com/heojae0281-source/autorace2026)
+
+</td><td width="48%" valign="top">
+
+<img src="https://raw.githubusercontent.com/heojae0281-source/autorace2026/main/media/bag_three_lane_map.gif" width="100%" alt="3차선 장애물 회피 판단 지도 (대회장 bag)"/>
+
+</td></tr>
+<tr><td width="52%" valign="top">
+
+#### 🏁 HL FMA 2026 — 1/5 스케일카 자율주행
+<sub>2026.07 – 2026.09 · 팀 FOSCAR · ROS 2 Humble · C++ / Python</sub>
+
+🏆 **완주상** (한라대학교 총장상)
+
+- **동적 장애물 정지**를 처음부터 끝까지 맡았어요
+  - 라이다 장애물 인지 노드 (3D → 2D 라이다 포팅)
+  - 카메라 · 라이다 교차 확인 정지 판단 (6초 재판단, 미션 구간에서만 동작)
+  - YOLO 더미 인형 검출기
+- 대회 차량으로 아두이노 통신과 GPS RTK 원리 · 보정을 배웠어요
+
+<sub>코드는 팀 레포(비공개)에 있어요. 오른쪽은 대회 날 주행 기록(bag)을 다시 그린 장면이에요.</sub>
+
+</td><td width="48%" valign="top">
+
+<img src="assets/hlfma_dynamic_stop.gif" width="100%" alt="동적 장애물 앞 정지 장면"/>
+
+</td></tr>
+<tr><td width="52%" valign="top">
+
+#### 🐙 현대모비스 로보틱스 경진대회 2027
+<sub>2026.11 · 팀 FOSCAR · 결과 대기 중</sub>
+
+- 물건을 집는 **그리퍼 설계**를 맡았어요
+- 골판지로 만든 촉수 6개짜리 문어손 그리퍼를 설계하고 제작까지 했어요
+
+</td><td width="48%" valign="top">
+
+▶️ [영상 과제 보기 (YouTube)](https://youtu.be/r3deNV6P4wA)
 
 </td></tr>
 </table>
+
+---
+
+### 🏆 More Competitions
+
+- 💾 **SK하이닉스 AI 해커톤** (AI 활용능력평가) · 2026 — 2차 예선 진출
+- 🌊 **SEA:ME 해커톤** · 2026 — Roboflow로 YOLO 학습, 카메라 캘리브레이션, 회전교차로 로직을 익혔어요
+- 🚗 **제9회 국민대 자율주행 경진대회** · 2026
+  - 시뮬레이터에서 ROI를 잘라 HSV로 신호등 색을 구분하는 인지 로직을 만들었어요
+  - 자율주차 개발 계획서에서 ROS 2 노드 구조 설계, Hybrid A* 경로 계획, 통합을 맡았어요 ([A*](https://heojae.tistory.com/5) · [Theta*](https://heojae.tistory.com/6) 코드 분석을 바탕으로)
+
+---
+
+### 📚 Study Log
+
+📝 [heojae.tistory.com](https://heojae.tistory.com/)
+
+**코드 분석** (2026.05)
+[Kalman Filter](https://heojae.tistory.com/2) · [EKF](https://heojae.tistory.com/3) · [UKF](https://heojae.tistory.com/4) · [A*](https://heojae.tistory.com/5) · [Theta*](https://heojae.tistory.com/6)
+
+**논문 분석** (2026.09 – 11, End-to-End 스터디)
+- [E2E 자율주행 Systematic Review](https://heojae.tistory.com/7)
+- [End-to-end Autonomous Driving: Challenges and Frontiers](https://heojae.tistory.com/8)
+- [ChauffeurNet](https://heojae.tistory.com/9)
+- [SimLingo](https://heojae.tistory.com/10)
+- [Unifying Language-Action Understanding and Generation for Autonomous Driving](https://heojae.tistory.com/11)
+
+---
+
+### 🧑‍🏫 Teaching
+
+- 📖 **End-to-End 논문 스터디 운영** — 논문 5편을 같이 읽고 리뷰를 정리했어요
+- 🛣️ **LIMO 라인트레이싱 과제** (2026.10) — 신입부원에게 주행 bag을 나눠 주고, 각자 짠 `line_tracer.py`를 받아 채점했어요
+- 🚙 **신입 자율주행 기초 스터디** — 대회에서 배운 걸로 4주 강의자료와 실습 과제 · 채점기를 만들었어요 (진행 예정)
 
 ---
 
