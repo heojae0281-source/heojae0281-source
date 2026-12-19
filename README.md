@@ -72,9 +72,11 @@ $ cat interests.txt
 - 물건을 집는 **그리퍼 설계**를 맡았어요
 - 골판지로 만든 촉수 6개짜리 문어손 그리퍼를 설계하고 제작까지 했어요
 
+▶️ [영상 과제 보기 (YouTube)](https://youtu.be/r3deNV6P4wA)
+
 </td><td width="48%" valign="top">
 
-▶️ [영상 과제 보기 (YouTube)](https://youtu.be/r3deNV6P4wA)
+<img src="assets/mobis_gripper.gif" width="100%" alt="문어손 그리퍼로 전선 뭉치와 테이프를 집는 장면"/>
 
 </td></tr>
 </table>
